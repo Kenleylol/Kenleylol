@@ -177,6 +177,7 @@ slab(bm, pts, (1, 0, 0), 0.05)
 bmesh.ops.triangulate(bm, faces=bm.faces[:], quad_method="BEAUTY", ngon_method="EAR_CLIP")
 bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
 bmesh.ops.mirror(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], axis="X")   # left side copy
+bmesh.ops.reverse_faces(bm, faces=[f for f in bm.faces if f.calc_center_median().x < 0])  # mirror flips winding
 bolts = new_obj("Bolts", bm, M_BOLT, angle=10)
 
 # ---------------- Glass (dark tint) ----------------
