@@ -1,0 +1,21 @@
+car=Inferno Drake
+triangles=9340
+size_m=(3.170 W, 3.976 L, 1.670 H)
+size_studs=(11.32 W, 14.20 L, 5.96 H)
+ground_z_m=-0.8349
+  Body: tris=2948 origin=(0.0, 0.0, 0.0)
+  Glass: tris=260 origin=(0.0, 0.0, 0.0)
+  Accent: tris=464 origin=(0.0, 0.0, 0.0)
+  Trim: tris=216 origin=(0.0, 0.0, 0.0)
+  Glow: tris=304 origin=(0.0, 0.0, 0.0)
+  Horns: tris=372 origin=(0.0, 0.0, 0.0)
+  Spines: tris=308 origin=(0.0, 0.0, 0.0)
+  Eyes: tris=104 origin=(0.0, 0.0, 0.0)
+  FireMouth: tris=116 origin=(0.0, 0.0, 0.0)
+  Wing_R: tris=148 origin=(0.658, -1.652, 0.296)
+  Wing_L: tris=148 origin=(-0.658, -1.652, 0.296)
+  WheelFL: tris=796 origin=(-0.762, 0.98, -0.488)
+  RimGlow: tris=768 origin=(0.0, 0.0, 0.0)
+  WheelFR: tris=796 origin=(0.762, 0.98, -0.488)
+  WheelRL: tris=796 origin=(-0.778, -1.176, -0.46)
+  WheelRR: tris=796 origin=(0.778, -1.176, -0.46)

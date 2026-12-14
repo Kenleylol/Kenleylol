@@ -1,0 +1,135 @@
+{
+ "name": "Inferno Drake",
+ "length_studs": 14.2,
+ "tris": 9340,
+ "colors": {
+  "Body": {
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "kind": "plastic"
+  },
+  "Accent": {
+   "rgb": [
+    30,
+    20,
+    22
+   ],
+   "kind": "plastic"
+  },
+  "Glass": {
+   "rgb": [
+    18,
+    16,
+    26
+   ],
+   "kind": "glass"
+  },
+  "Trim": {
+   "rgb": [
+    20,
+    20,
+    24
+   ],
+   "kind": "plastic"
+  },
+  "Glow": {
+   "rgb": [
+    255,
+    140,
+    20
+   ],
+   "kind": "neon"
+  },
+  "RimGlow": {
+   "rgb": [
+    255,
+    100,
+    15
+   ],
+   "kind": "neon"
+  },
+  "WheelFL": {
+   "rgb": [
+    16,
+    16,
+    18
+   ],
+   "kind": "plastic"
+  },
+  "WheelFR": {
+   "rgb": [
+    16,
+    16,
+    18
+   ],
+   "kind": "plastic"
+  },
+  "WheelRL": {
+   "rgb": [
+    16,
+    16,
+    18
+   ],
+   "kind": "plastic"
+  },
+  "WheelRR": {
+   "rgb": [
+    16,
+    16,
+    18
+   ],
+   "kind": "plastic"
+  },
+  "Horns": {
+   "rgb": [
+    34,
+    20,
+    22
+   ],
+   "kind": "plastic"
+  },
+  "Spines": {
+   "rgb": [
+    28,
+    18,
+    20
+   ],
+   "kind": "plastic"
+  },
+  "Eyes": {
+   "rgb": [
+    255,
+    150,
+    20
+   ],
+   "kind": "neon"
+  },
+  "FireMouth": {
+   "rgb": [
+    255,
+    110,
+    20
+   ],
+   "kind": "neon"
+  },
+  "Wing_R": {
+   "rgb": [
+    200,
+    55,
+    25
+   ],
+   "kind": "plastic"
+  },
+  "Wing_L": {
+   "rgb": [
+    200,
+    55,
+    25
+   ],
+   "kind": "plastic"
+  }
+ }
+}
