@@ -28,13 +28,17 @@ local FLAME_COLOR = ColorSequence.new({
 })
 
 local function carModelOf(part: Instance): Model?
-	local m: Instance? = part
-	local best: Model? = nil
+	-- nearest Model ancestor that is a whole car (has a PrimaryPart), else the nearest Model
+	local first: Model? = nil
+	local m: Instance? = part.Parent
 	while m and m ~= workspace and m ~= game do
-		if m:IsA("Model") then best = m end
+		if m:IsA("Model") then
+			first = first or m
+			if m.PrimaryPart then return m end
+		end
 		m = m.Parent
 	end
-	return best
+	return first
 end
 
 local function emitter(parent: Instance, props: { [string]: any }): ParticleEmitter
