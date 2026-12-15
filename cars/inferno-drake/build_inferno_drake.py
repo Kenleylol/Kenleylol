@@ -804,6 +804,22 @@ for nm, bm in parts.items():
     ob.select_set(False)
     objs.append(ob)
 
+# ---------------------------------------------------------------- stretch the whole car longer (kb 2026-12-14: "the car should be longer")
+STRETCH = float(arg("--stretch", "1.2"))
+if STRETCH != 1.0:
+    for o in objs:
+        if o.name.startswith("Wheel"):
+            o.location.y *= STRETCH                                        # move wheels, keep them round
+        elif o.name == "RimGlow":
+            for v in o.data.vertices:                                      # rings move with their wheel, stay round
+                cy = FY if v.co.y > 0 else RY
+                v.co.y = cy * STRETCH + (v.co.y - cy)
+        else:
+            o.location.y *= STRETCH
+            for v in o.data.vertices:
+                v.co.y *= STRETCH
+    bpy.context.view_layer.update()
+
 # ---------------------------------------------------------------- center + scale to meters
 def world_bbox(objs):
     pts = [o.matrix_world @ v.co for o in objs for v in o.data.vertices]
